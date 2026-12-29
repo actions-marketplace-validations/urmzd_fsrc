@@ -1,5 +1,58 @@
 # Changelog
 
+<!-- sr:release 4.0.6 -->
+## 4.0.6 (2026-12-21)
+
+### Bug Fixes
+
+- **release**: keep staged binaries out of the Cargo package (#32) ([e9dcdce](https://github.com/urmzd/fsrc/commit/e9dcdce1cbd7529b4b4ea115b11e703bb4161d76))
+
+[Full Changelog](https://github.com/urmzd/fsrc/compare/v4.0.5...v4.0.6)
+
+
+<!-- sr:release 4.0.5 -->
+## 4.0.5 (2026-12-20)
+
+### Bug Fixes
+
+- **action**: authenticate the release lookup with the supplied token (#31) ([8bf6cf3](https://github.com/urmzd/fsrc/commit/8bf6cf3cb854af5f3b622f07650ba9f56570c9f8))
+
+### Misc
+
+- **cargo**: add crates.io keywords and categories for search (#30) ([c6e84b0](https://github.com/urmzd/fsrc/commit/c6e84b00f28287d75ae5554222132084599f259f))
+- use anyshot, the new tool names (#29) ([ff7b081](https://github.com/urmzd/fsrc/commit/ff7b081c81fada1a7aa552c804cc4d45347a2717))
+- **release**: pin actions and keep caches out of the publishing job (#28) ([c90ce1d](https://github.com/urmzd/fsrc/commit/c90ce1d909712edfe4e6abb118aac4d53b79603d))
+- **showcase**: recapture screenshots (#27) ([51c159f](https://github.com/urmzd/fsrc/commit/51c159fcc4ed22dc4363930b319e2970e448cfa3))
+
+[Full Changelog](https://github.com/urmzd/fsrc/compare/v4.0.4...v4.0.5)
+
+
+## 4.0.4 (2026-10-29)
+
+### Bug Fixes
+
+- **deps**: patch vulnerable dependencies (#26) ([7db016f](https://github.com/urmzd/fsrc/commit/7db016f69391a5e74b7e2f93e1662f469316da19))
+
+[Full Changelog](https://github.com/urmzd/fsrc/compare/v4.0.3...v4.0.4)
+
+
+## 4.0.3 (2026-10-27)
+
+### Bug Fixes
+
+- **release**: build binaries from the bumped version (#25) ([1efdfd0](https://github.com/urmzd/fsrc/commit/1efdfd0a446f6a7707b74f7cab8b0bb170c899f6))
+
+### Misc
+
+- **readme**: align with fleet standard (#24) ([9e00355](https://github.com/urmzd/fsrc/commit/9e00355ec2668a58d6b90fd6b302a8434037fb5a))
+- **deps**: bump actions/checkout from 6 to 7 (#21) ([2e3f2a8](https://github.com/urmzd/fsrc/commit/2e3f2a8c380de2a8f594fb82c2899dbfc2437ff7))
+- **release**: read the sr-releaser key from the release environment (#23) ([9836ac2](https://github.com/urmzd/fsrc/commit/9836ac2bb0548881d9da465c9136a49a40cae243))
+- upgrade urmzd/sr action to v9 (#22) ([14eebaa](https://github.com/urmzd/fsrc/commit/14eebaa3c4a94157872d3a4d2f16047a5c92c968))
+- bump GitHub Actions to Node 24 majors and switch app token to client-id ([90f96f0](https://github.com/urmzd/fsrc/commit/90f96f035b380247857dc4bdaf024fef052a7906))
+
+[Full Changelog](https://github.com/urmzd/fsrc/compare/v4.0.2...v4.0.3)
+
+
 ## 4.0.2 (2026-05-25)
 
 ### Refactoring

@@ -1,18 +1,20 @@
 [package]
 name = "fsrc"
-version = "4.0.2"
+version = "4.0.6"
 edition = "2021"
-description = "Embed source files into any text file"
+description = "Keep code in your docs in sync: embed source files into READMEs and Markdown with comment markers"
+keywords = ["markdown", "readme", "documentation", "embed", "snippets"]
+categories = ["command-line-utilities", "text-processing", "development-tools"]
 license = "Apache-2.0"
 repository = "https://github.com/urmzd/fsrc"
 
 [dependencies]
 clap = { version = "4", features = ["derive"] }
 crossterm = "0.28"
-indicatif = "0.17"
+indicatif = "0.18"
 regex = "1"
 anyhow = "1"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-sha2 = "0.10"
+sha2 = "0.11"
 ureq = { version = "3", features = ["json"] }
